@@ -1,0 +1,32 @@
+# Name of location to run as
+LOCATION_CONFIG="ldn"
+
+LOG_FILE="/var/log/dns-sync.log"
+
+# Tool repository configuration
+# Only required if hosting the tool on a private Github / Gitlab instance
+TOOL_REPO_URL="https://github.com/Cave-Johnson/DNS-Sync.git"
+TOOL_TOKEN_NAME="your-tool-token-name"
+TOOL_ACCESS_TOKEN="your-tool-access-token"
+
+# DNS lists repository configuration
+# This must be created by you to store your DNS lists
+DNS_REPO_URL="https://github.com/yourusername/dns-lists.git"
+DNS_TOKEN_NAME="your-dns-token-name"
+DNS_ACCESS_TOKEN="your-dns-access-token"
+
+LOCAL_REPO_DIR="/opt/dns-sync"
+LOCAL_CONFIG_DIR="/etc/dns-sync"
+BIN_PATH="/usr/local/bin"
+PIHOLE_LIST_DIR="/etc/pihole"
+PIHOLE_CUSTOM_LIST="/etc/pihole/custom.list"
+CUSTOM_CRON="*/2 * * * *"
+CUSTOM_UPDATE_CRON="0 0 * * *"
+
+# Target Pi-hole version ("5" = legacy, "6" = API-based)
+PIHOLE_VERSION="6"
+
+# Pi-hole API endpoint and token (v6 only)
+PIHOLE_API_URL="http://127.0.0.1/api"
+PIHOLE_API_TOKEN="put-your-api-token-here"
+PIHOLE_INSECURE=true
